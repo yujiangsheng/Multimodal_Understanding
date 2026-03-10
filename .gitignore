@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 数据目录（运行时生成，不纳入版本控制）
+data/memory/memory.json
+data/knowledge_base/index.json
+data/uploads/*
+!data/uploads/.gitkeep

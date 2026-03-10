@@ -1,0 +1,18 @@
+# ── Core: LLM Backend ────────────────────────────────────────────
+ollama>=0.4.0                # Ollama Python SDK (chat, embed, vision)
+
+# ── Web Search & Scraping ────────────────────────────────────────
+requests>=2.28.0             # HTTP client for DuckDuckGo search & page fetch
+beautifulsoup4>=4.12.0       # HTML parsing for search results & page extraction
+
+# ── Image Processing ─────────────────────────────────────────────
+Pillow>=9.0.0                # Image handling & validation
+
+# ── CLI Interface ────────────────────────────────────────────────
+rich>=13.0.0                 # Rich terminal output (Markdown, tables, panels)
+
+# ── Web Interface ────────────────────────────────────────────────
+flask>=3.0.0                 # Web backend serving chat UI & REST API
+
+# ── Optional: PDF Support ────────────────────────────────────────
+# PyPDF2>=3.0.0              # Uncomment for PDF document indexing support
